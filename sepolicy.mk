@@ -1,6 +1,6 @@
 # Additional Nexus Sepolicy
-#BOARD_VENDOR_SEPOLICY_DIRS += \
-#    device/nexus/sepolicy/legacy/vendor
+BOARD_VENDOR_SEPOLICY_DIRS += \
+    device/nexus/sepolicy/legacy/vendor
 
 #SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
 #    device/nexus/sepolicy/legacy/private
